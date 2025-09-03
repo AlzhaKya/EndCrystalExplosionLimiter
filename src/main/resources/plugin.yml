@@ -1,0 +1,6 @@
+name: EndCrystalExplosionLimiter
+version: "1.0.0"
+api: ["1.0.0"]
+author: AlzhaKya
+description: Prevents excessive crystal explosion chaining
+main: org.alzhakya.EndCrystalExplosionLimiter
